@@ -650,9 +650,9 @@ success
 **请求示例**:
 ```javascript
 {
-                "amount": "回调请以这个字段作为结算金额字段",
+                "amount": "",
 		"commission": "",
-		"orderAmount": "只做订单请求金额比对",
+		"orderAmount": "",
 		"orderId": "",
 		"param": "",
 		"sign": "",
