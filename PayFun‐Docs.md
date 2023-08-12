@@ -638,7 +638,7 @@ success
 
 | 参数名称 | 参数说明 | 类型 | schema |
 | -------- | -------- | ----- |----- | 
-|&emsp;&emsp;amount|实收金额-处理订单请使用实收金额，订单金额仅供对单使用|string||
+|&emsp;&emsp;amount|实收金额-处理订单请使用该字段，订单金额仅供对单使用|string||
 |&emsp;&emsp;commission|手续费|string||
 |&emsp;&emsp;orderAmount|订单金额-仅供对单使用|string||
 |&emsp;&emsp;orderId|商户订单号|string||
@@ -650,9 +650,9 @@ success
 **请求示例**:
 ```javascript
 {
-                "amount": "",
+                "amount": "回调请以这个字段作为结算金额字段",
 		"commission": "",
-		"orderAmount": "",
+		"orderAmount": "只做订单请求金额比对",
 		"orderId": "",
 		"param": "",
 		"sign": "",
